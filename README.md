@@ -217,13 +217,9 @@ Trading automation platform that executes trades based on strategies and provide
 
 <img src="https://streak-stats.demolab.com?user=Ekisa02&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ekisa02&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies" />
-
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ekisa02&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=ffffff" alt="Contribution activity graph" width="100%" />
+<img src="https://raw.githubusercontent.com/Ekisa02/Ekisa02/output/github-snake.svg" alt="Contribution snake" width="100%" />
 
 </div>
 
