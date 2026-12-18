@@ -1,30 +1,67 @@
-# 👋 Hi there, I'm Ekisa Joseph  
-🚀 **Software Engineer** | 📱 **Android & Cloud Developer** | 🌍 **Tech for Impact Builder**
+<!-- ===================== HEADER ===================== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ekisa%20Joseph&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AI%20Engineer%20%7C%20Tech%20for%20Impact&descAlignY=58&descSize=18" width="100%" alt="Header" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Android+%26+Cloud+Developer;AI+%26+Automation+Engineer;Building+systems+that+people+depend+on;AgriTech+%C2%B7+ClimateTech+%C2%B7+CivicTech" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Ekisa02&label=Profile+views&color=7C3AED&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Ekisa02?label=Followers&style=for-the-badge&logo=github&color=24292e" alt="Followers" />
+
+<br/><br/>
+
+<a href="mailto:josephekisaopurongo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ekisa-joseph-opurongo"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ekisa-joseph-opurongo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://wa.me/254741187375"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://x.com/JOSE23943856188"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://instagram.com/Joseph_opurongo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I design and engineer scalable, intelligent software systems that blend mobile-first architectures, cloud-native services, and AI-driven insights to solve real-world problems.
+I design and engineer scalable, intelligent software systems that blend **mobile-first architectures**, **cloud-native services** and **AI-driven insights** to solve real-world problems.
 
-My expertise lies in taking ideas from concept → architecture → production, building solutions that are reliable, performant, and human-centric. I focus on creating experiences where technology anticipates user needs, augments decision-making, and drives measurable impact.
+I take ideas from **concept → architecture → production**, building solutions that are reliable, performant and human-centric: experiences where technology anticipates user needs, augments decision-making and drives measurable impact.
 
-I’m passionate about applying technology to:
+**I'm passionate about applying technology to:**
 
-🌱 Climate & Agriculture – AI-powered tools for sustainable farming and environmental management
-📊 Data-driven systems – leveraging machine learning and analytics to transform data into actionable insights
-🏛️ Civic & community technology – empowering people with intelligent, accessible, and transparent platforms
+| | Focus | What I build |
+|---|---|---|
+| 🌱 | **Climate & Agriculture** | AI-powered tools for sustainable farming and environmental management |
+| 📊 | **Data-driven systems** | Machine learning and analytics that turn data into actionable insight |
+| 🏛️ | **Civic & community tech** | Intelligent, accessible and transparent platforms for people |
 
-I don’t just code — I build systems that think, learn, and serve people effectivel **systems that people depend on**.
+> I don't just code. I build **systems that people depend on**.
 
 ---
 
 ## ⚙️ Tech Stack & Expertise
 
-### 🧠 Languages
-`Java` `Kotlin` `JavaScript` `TypeScript` `Python`
+<div align="center">
 
-### 📱 Mobile Development
+<img src="https://skillicons.dev/icons?i=kotlin,java,js,ts,py,react,nodejs,express,spring,html,css&perline=11" alt="Languages and frameworks" />
+<br/>
+<img src="https://skillicons.dev/icons?i=androidstudio,firebase,mongodb,postgres,aws,gcp,vercel,tailwind,figma,git,github&perline=11" alt="Tools and platforms" />
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,kali&perline=11" alt="Systems" />
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Mobile
 - Android SDK (Jetpack, MVVM, LiveData, Room)
 - Kotlin Coroutines & Flow
 - React Native (Expo)
@@ -32,147 +69,193 @@ I don’t just code — I build systems that think, learn, and serve people effe
 
 ### 🌐 Backend & Cloud
 - Firebase (Auth, Firestore, Functions, FCM)
-- Node.js (Express)
-- Spring Boot (Microservices & APIs)
-- MongoDB, PostgreSQL (Neon)
-- Appwrite
+- Node.js (Express), Spring Boot (microservices & APIs)
+- MongoDB, PostgreSQL (Neon), Appwrite
 - Google Cloud & AWS basics
 
-### ⚡ DevOps & Deployment
-- Git & GitHub Actions
-- CI/CD workflows
-- Vercel & cloud deployments
-- Play Store publishing & app lifecycle management
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 AI, Automation & Data
 - n8n & Make.com (workflow automation)
 - Google Colab & Kaggle (data experiments)
 - IBM Cloud integrations
 
-### 🎨 UI/UX & Product Thinking
-- Figma (Design systems & prototyping)
-- Tailwind CSS
-- User-centered design & usability testing
+### ⚡ DevOps & Deployment
+- Git & GitHub Actions, CI/CD workflows
+- Vercel & cloud deployments
+- Play Store publishing & app lifecycle management
 
-### 🔐 Security & Systems Awareness
-- Secure API handling
-- Authentication flows (JWT, OAuth)
-- Basic penetration testing (Kali Linux environment)
+### 🎨 UI/UX & 🔐 Security
+- Figma, Tailwind CSS, usability testing
+- Secure API handling, JWT & OAuth
+- Basic penetration testing (Kali Linux)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Current Projects
+## 🚀 Featured Projects
 
-### 🌾 AgroShield360 *(Flagship Project)*
-A smart agriculture platform focused on:
-- Crop monitoring & advisory systems  
-- Farmer support tools powered by data  
-- Scalable backend for agricultural insights  
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 AgroShield360 ⭐
+*Flagship project*
+
+Smart agriculture platform with crop monitoring and advisory systems, data-powered farmer support tools and a scalable backend for agricultural insights.
 
 > Bridging technology and agriculture to improve productivity and resilience.
 
----
+</td>
+<td width="50%" valign="top">
 
+### 🌳 MTi-Carbo App
 
-### 🌳 MTi-Carbo App  
-A climate-tech mobile solution for:
-- Tree carbon estimation 🌱  
-- Environmental valuation models  
-- Data-backed sustainability insights  
+Climate-tech mobile solution for tree carbon estimation, environmental valuation models and data-backed sustainability insights.
 
----
+> Making carbon measurement accessible.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🤖 ExpenseFlow-Agent *(AutoExpenseFlow)*
-An AI-powered enterprise solution built with **IBM watsonx** that:
-- Automates corporate expense processing  
-- Uses document intelligence for receipt analysis  
-- Enforces company policies automatically  
-- Integrates with ERP systems for seamless workflows  
+
+AI-powered enterprise solution built with **IBM watsonx**: automates corporate expense processing, analyses receipts with document intelligence, enforces company policies and integrates with ERP systems.
 
 > Reducing manual overhead and improving financial transparency.
 
----
+</td>
+<td width="50%" valign="top">
 
-### 📈 QXBoost  
-A fully automated, no-code loyalty engine for **Qubic Exchange (QX)**:
-- Identifies high-value investors ("Whales") in real-time  
-- Tracks holding behavior and engagement  
-- Incentivizes long-term investment strategies  
+### 📈 QXBoost
 
-> Turning user behavior into intelligent reward systems.
+Fully automated, no-code loyalty engine for **Qubic Exchange (QX)**: identifies high-value investors ("Whales") in real time, tracks holding behaviour and engagement, and incentivises long-term investment.
 
----
+> Turning user behaviour into intelligent reward systems.
 
-### 🤖 Auto-Trader  
-A comprehensive trading automation platform that:
-- Executes trades automatically based on strategies  
-- Provides analytics and optimization tools  
-- Simplifies complex trading workflows  
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🤖 Auto-Trader
+
+Trading automation platform that executes trades based on strategies and provides analytics and optimisation tools, simplifying complex trading workflows.
 
 > Empowering smarter and faster decision-making in trading environments.
 
+</td>
+</tr>
+</table>
+
 ---
 
+## 🎓 Certifications & Badges
+
+### 🛡️ Cisco Networking Academy
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="260">
+  <img src="assets/badges/cisco-digital-safety-and-security-awareness.png" width="150" alt="Digital Safety and Security Awareness" /><br/>
+  <b>Digital Safety and Security Awareness</b><br/>
+  <sub>Issued Dec 18, 2026 · 6 hrs · ICT Authority, Kenya</sub>
+</td>
+<td align="center" width="260">
+  <img src="assets/badges/cisco-introduction-to-cybersecurity.png" width="150" alt="Introduction to Cybersecurity" /><br/>
+  <b>Introduction to Cybersecurity</b><br/>
+  <sub>Issued Mar 20, 2026</sub>
+</td>
+</tr>
+</table>
+</div>
+
+### 🏅 Kaggle Achievements
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="140"><img src="assets/badges/1-year-on-kaggle.png" width="80" alt="1 Year on Kaggle" /><br/><sub><b>1 Year on Kaggle</b></sub></td>
+<td align="center" width="140"><img src="assets/badges/getting-started-competitor.png" width="80" alt="Getting Started Competitor" /><br/><sub><b>Getting Started Competitor</b></sub></td>
+<td align="center" width="140"><img src="assets/badges/python-coder.png" width="80" alt="Python Coder" /><br/><sub><b>Python Coder</b></sub></td>
+<td align="center" width="140"><img src="assets/badges/github-coder.png" width="80" alt="Github Coder" /><br/><sub><b>Github Coder</b></sub></td>
+<td align="center" width="140"><img src="assets/badges/code-tagger.png" width="80" alt="Code Tagger" /><br/><sub><b>Code Tagger</b></sub></td>
+<td align="center" width="140"><img src="assets/badges/code-forker.png" width="80" alt="Code Forker" /><br/><sub><b>Code Forker</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/badges/notebook-modeler.png" width="80" alt="Notebook Modeler" /><br/><sub><b>Notebook Modeler</b></sub></td>
+<td align="center"><img src="assets/badges/dataset-creator.png" width="80" alt="Dataset Creator" /><br/><sub><b>Dataset Creator</b></sub></td>
+<td align="center"><img src="assets/badges/competition-modeler.png" width="80" alt="Competition Modeler" /><br/><sub><b>Competition Modeler</b></sub></td>
+<td align="center"><img src="assets/badges/kaggle-community.png" width="80" alt="Kaggle Community" /><br/><sub><b>Kaggle Community</b></sub></td>
+<td align="center"><img src="assets/badges/kaggle-badge-moon.png" width="80" alt="Kaggle badge" /><br/><sub><b>Kaggle Badge</b></sub></td>
+<td align="center"><img src="assets/badges/agent-of-discord.png" width="80" alt="Agent of Discord" /><br/><sub><b>Agent of Discord</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="assets/badges/learner.png" width="80" alt="Learner" /><br/><sub><b>Learner</b></sub></td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+</table>
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ekisa02&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ekisa02&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Ekisa02&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ekisa02&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ekisa02&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=ffffff" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+---
 
 ## 🏆 Key Highlights
 
 - 📲 Built and deployed **production-grade Android apps**
 - ⚙️ Strong experience in **end-to-end system development**
-- 🧩 Skilled at breaking down complex problems into scalable solutions
-- 🌍 Focused on **impact-driven technology (AgriTech, ClimateTech, CivicTech)**
+- 🧩 Skilled at breaking complex problems into scalable solutions
+- 🌍 Focused on **impact-driven technology** (AgriTech, ClimateTech, CivicTech)
 - 🤝 Proven ability to work across **technical and non-technical teams**
-
----
 
 ## 📌 What Sets Me Apart
 
 - I think in **systems, not just features**
-- I prioritize **real users and real problems**
+- I prioritise **real users and real problems**
 - I combine **engineering + product thinking**
-- I build with **scalability and sustainability in mind**
+- I build with **scalability and sustainability** in mind
 
 ---
 
-## 📫 Let’s Connect
+## 📫 Let's Connect
 
-📧 Email: [josephekisaopurongo@gmail.com](mailto:josephekisaopurongo@gmail.com)  
-💼 LinkedIn: [Joseph Ekisa](https://www.linkedin.com/in/ekisa-joseph-opurongo)  
-🗂️ GitHub: [Ekisa02](https://github.com/Ekisa02)  
-💬 WhatsApp: [+254741187375](https://wa.me/254741187375)  
-🐦 Twitter: [@Ekisa-joseph-opurongo](x.com/JOSE23943856188)  
-📸 Instagram: [@dev_ekisa](https://instagram.com/Joseph_opurongo)  
-💻 Portfolio: [Portfolio Link](https://ekisa-joseph-opurongo.vercel.app/))  
+<div align="center">
 
-> _“Technology should not just function — it should create impact.”_
+📧 [josephekisaopurongo@gmail.com](mailto:josephekisaopurongo@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/ekisa-joseph-opurongo) · 💻 [Portfolio](https://ekisa-joseph-opurongo.vercel.app/) · 💬 [WhatsApp](https://wa.me/254741187375)
 
-## 🚀 **Tech Logos**
+<br/>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="Android Studio" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="Android" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="Firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="Express.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" />
-</div>
+*"Technology should not just function. It should create impact."*
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer" />
 
-## 🔗 **Social Links**
-
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FC6D26&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Stackoverflow&logo=stackoverflow&label=&color=FE7A16&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Visual%20Studio%20Marketplace&logo=visualstudio&label=&color=e2165e&logoColor=white&labelColor=&style=for-the-badge" height="35" />
-  <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" />
 </div>
